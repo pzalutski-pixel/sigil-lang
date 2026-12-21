@@ -119,6 +119,6 @@ Quy trình CI đối chiếu tệp kết quả với thư viện tiktoken.
 
 ## Tái sử dụng
 
-- [Sigil tại commit gốc](https://github.com/xulytiengviet/vipromt/tree/9c7de956d926fba2f9d5c0598b35c57fb6399f7f) giữ nguyên Rust/LLVM. Lớp mới dùng đồ thị biểu thức, xuất một tập con hành vi vô hướng và tính mã hợp đồng theo [hash.rs](../compiler/src/hash.rs). Chưa xác nhận toàn bộ vòng biên dịch LLVM cho mã xuất.
+- [Sigil tại commit gốc](https://github.com/xulytiengviet/vipromt/tree/9c7de956d926fba2f9d5c0598b35c57fb6399f7f) giữ nguyên Rust/LLVM. Lớp mới dùng đồ thị biểu thức, xuất một tập con hành vi vô hướng và tính mã hợp đồng theo [hash.rs](../compiler/src/hash.rs). Bài kiểm tra [Sigil trên Linux](tests/sigil.sh) biên dịch một hàm tổng bình phương qua LLVM, liên kết C và thử năm cặp số.
 - [ViCore 0.3.0](https://github.com/xulytiengviet/vicore/tree/4d92cb3900cba771e18877ff030d97836b1f123b) được giữ nguyên ba tệp theo [NOTICE](NOTICE). [TinyKk](https://github.com/xulytiengviet/TinyKk/blob/3df024c30e4add54f5aefddae32d14ef8875352a/specs/shared-library.v1.json) chỉ làm danh mục đối chiếu. Không thay đổi ID đặc trưng.
 - [Adapter CVNSS4.0](integrations/vicore.mjs) dùng `annotated(ir,text,converterPath,mode)` tại máy người dùng. ViCore kiểm tra SHA-256, phiên bản 5.0.0-audit-safe và 23 ca tự kiểm thử. Đặt `VIPROMT_CONVERTER` khi chạy kiểm thử tích hợp. Văn bản gốc và ứng viên giải mã nằm ngoài chuỗi IR. Không dùng mã CVSS làm định danh duy nhất và không phát hành kèm bộ chuyển đổi.
