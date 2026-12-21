@@ -1,0 +1,177 @@
+{
+  "schema": "vicore.integration/1",
+  "version": "0.3.0",
+  "principle": "Đóng băng cấu trúc ngôn ngữ, không đóng băng năng lực học của AI.",
+  "publication": {
+    "url": "https://xulytiengviet.github.io/CVNSS4.0/",
+    "repo": "xulytiengviet/CVNSS4.0",
+    "revision": "f20c1df6258a892e1761caea4b887dd68cff8938",
+    "index_blob": "185d215bdb22f1abbe5e1c79c49b628c6d326a3d",
+    "components": [
+      "CQN",
+      "CVN",
+      "KHD"
+    ],
+    "published_counts": {
+      "latin_letters": 26,
+      "mark_symbols": 18,
+      "core_conventions": 52
+    },
+    "layers": [
+      "infrastructure",
+      "data",
+      "core",
+      "services",
+      "applications"
+    ],
+    "policy": "parallel with Quốc ngữ; canonical inverse is not lossless"
+  },
+  "converter": {
+    "path": "assets/cvnss-converter.js",
+    "version": "5.0.0-audit-safe",
+    "sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+    "blob": "1d9d336bf19d8aa59807761cf02f99f35718748e",
+    "self_tests": 23,
+    "audit": {
+      "baseRows": 758,
+      "totalPatchEntries": 336,
+      "ambiguityGroups": 56,
+      "criticalCollisionGroups": 5,
+      "silentReverseOverwrite": 0
+    }
+  },
+  "tinykk": {
+    "repo": "xulytiengviet/TinyKk",
+    "revision": "3df024c30e4add54f5aefddae32d14ef8875352a",
+    "registry": "specs/shared-library.v1.json",
+    "registry_blob": "997cfb2324d3e647d0c3c2088f6047ce51110577",
+    "contract": "specs/unified-ecosystem.v1.json",
+    "contract_blob": "b9c379fd5eff8ff7526a27cefa3df75915017f93",
+    "feature_abi": {
+      "schema": "tinykk.structured/2",
+      "sizes": [
+        26,
+        174,
+        8,
+        23363
+      ],
+      "rules_sha256": "4508676a7ff5ec2334f626173c5e53e1b6b44e3d5885569b6e566cd5ce75c60b",
+      "converter_sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+      "inventory_sha256": "47c981762523f5e443b51de98552bfe99b23d25bd04a7f570b3bb432a6566fa8",
+      "surface_policy": "nfc-lower-title-marked-upper-ascii-acronyms-literal-v1"
+    },
+    "mapping_sha256": "db5f17e4733d1bdd7ad8fe1adb061c6fb31090cd3a101487a392e5f6fde53503",
+    "source_blobs": {
+      "linguistic.py": "78f364cb8e5555f2105f3d90892d314cdfe9a722",
+      "core_contract.py": "3c1ab780add302318528b81040a5ca3ae0173a02",
+      "__init__.py": "2806cd17570da1114fc431b45ca11646d1eca21a"
+    }
+  },
+  "interchange": {
+    "schema": "vicore.text/1",
+    "offsets": "Unicode code points; half open",
+    "raw": "exact input; do not normalize",
+    "converted": "converter output; may normalize; may be ambiguous",
+    "token_ids": "local only",
+    "weights": "local only",
+    "extensions": "explicit local adapters; no auto execution"
+  },
+  "sources": {
+    "cvnss": {
+      "repo_key": "publication",
+      "directory": "upstream/cvnss",
+      "files": [
+        "assets/cvnss-converter.js"
+      ]
+    },
+    "tinykk": {
+      "repo_key": "tinykk",
+      "directory": "upstream/tinykk",
+      "files": [
+        "specs/shared-library.v1.json",
+        "specs/unified-ecosystem.v1.json",
+        "tinykk/__init__.py",
+        "tinykk/linguistic.py",
+        "tinykk/core_contract.py",
+        "tinykk/cvnss_rules.v1.json",
+        "scripts/verify_shared_library.py",
+        "scripts/verify_unified_ecosystem.py"
+      ]
+    }
+  },
+  "ownership": {
+    "converter": "CVNSS4.0",
+    "feature-abi": "TinyKk",
+    "catalog": "TinyKk",
+    "base27-codec": "B27",
+    "ternary-kernels": "trit-engine",
+    "candidate-search": "kifa",
+    "candidate-spans": "TriNet",
+    "corpus": "Vcorplus",
+    "lexicon-data": "com",
+    "generative-training": "vinano",
+    "phoneme-table": "B27-G2P",
+    "speech-middleware": "bila-g2p",
+    "js-frontend": "bilascript",
+    "native-compiler": "kokakola",
+    "integration-api": "vicore"
+  },
+  "known_duplicate_blobs": [
+    {
+      "sha": "1d9d336bf19d8aa59807761cf02f99f35718748e",
+      "owner": "CVNSS4.0",
+      "path": "assets/cvnss-converter.js",
+      "copies": 6,
+      "bytes": 73091
+    },
+    {
+      "sha": "a35a1fa5e1c9a5b4ce51e740eaa3b5e7f46474e9",
+      "owner": "TinyKk",
+      "path": "tinykk/cvnss_rules.v1.json",
+      "copies": 3,
+      "bytes": 22791
+    },
+    {
+      "sha": "78f364cb8e5555f2105f3d90892d314cdfe9a722",
+      "owner": "TinyKk",
+      "path": "tinykk/linguistic.py",
+      "copies": 3,
+      "bytes": 6175
+    },
+    {
+      "sha": "3c1ab780add302318528b81040a5ca3ae0173a02",
+      "owner": "TinyKk",
+      "path": "tinykk/core_contract.py",
+      "copies": 3,
+      "bytes": 2436
+    },
+    {
+      "sha": "b4011f2dde8f8214f5b5a980280ff702d57a16c2",
+      "owner": "kifa",
+      "path": "src/search.js",
+      "copies": 2,
+      "bytes": 3699
+    },
+    {
+      "sha": "e6908dca726f990215c5fc84156923ce613f7b04",
+      "owner": "TriNet",
+      "path": "trinet/tokens.mjs",
+      "copies": 2,
+      "bytes": 2345
+    }
+  ],
+  "hygiene": {
+    "tracked_runtime_max_bytes": 65536,
+    "forbidden_dirs": [
+      "vendor",
+      "upstream",
+      "node_modules",
+      "dist",
+      "build",
+      "__pycache__",
+      "weights",
+      "checkpoints"
+    ],
+    "duplicate_policy": "One canonical source; exact offline mirrors in external repositories must have provenance and parity; never delete based on hash alone."
+  }
+}

@@ -1,0 +1,7 @@
+ViPromt IR
+Sigil contract layout and leaf format derived from xulytiengviet/vipromt
+at 9c7de956d926fba2f9d5c0598b35c57fb6399f7f (pzalutski-pixel/sigil-lang), Apache-2.0.
+integrations/sigil.mjs is a new Node implementation of the scalar export subset.
+vendor/vicore includes unmodified src/index.cjs, specs/integration.v1.json
+and LICENSE from xulytiengviet/vicore at 4d92cb3900cba771e18877ff030d97836b1f123b,
+Copyright (c) 2026 Long Ngo, MIT. No converter or tokenizer data is distributed.

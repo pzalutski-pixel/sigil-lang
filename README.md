@@ -1,3 +1,21 @@
+# ViPromt IR · LLM ↔ LLM
+
+[Hướng dẫn tiếng Việt và SDK](ir/README.md) · [Đặc tả v1](ir/SPEC.md) · [Số liệu token](ir/bench/results.json)
+
+This fork adds an experimental compact i32 expression and reduction layer in
+[`ir/`](ir/). One wire program can generate Python, Rust, Go, TypeScript or
+C++20, with a separate scalar export subset for Sigil. Example dot product
+`1:0|svu*+`. The original Sigil compiler and build below remain independent.
+Token measurements cover code and explicitly defined envelopes. They do not
+measure model usage, training or subscription quotas.
+
+```sh
+cd ir
+node src/cli.mjs run '1:0|svu*+' '[[1,-1,0,1],[4,3,7,-2]]'
+```
+
+---
+
 # Sigil
 
 **An experimental, AI-native programming language — designed to be written by AI, compiled to native code through Rust and LLVM.**

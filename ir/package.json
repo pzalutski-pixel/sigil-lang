@@ -1,0 +1,46 @@
+{
+  "name": "@xulytiengviet/vipromt",
+  "version": "0.1.0",
+  "description": "Bounded i32 agent IR, transpilers and stateless MCP",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xulytiengviet/vipromt.git",
+    "directory": "ir"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.mts",
+      "import": "./src/index.mjs"
+    },
+    "./sigil": "./integrations/sigil.mjs",
+    "./vicore": "./integrations/vicore.mjs",
+    "./mcp": "./src/mcp.mjs"
+  },
+  "bin": {
+    "vipromt": "src/cli.mjs",
+    "vipromt-mcp": "src/stdio.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "parity": "node tests/parity.mjs",
+    "bench": "node bench/measure.mjs",
+    "mcp": "node src/stdio.mjs"
+  },
+  "files": [
+    "src",
+    "vendor",
+    "integrations",
+    "agent",
+    "LICENSE",
+    "NOTICE",
+    "examples",
+    "SPEC.md",
+    "tests",
+    "bench"
+  ]
+}
