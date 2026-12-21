@@ -94,3 +94,7 @@ jobs:
           done
 
           echo "All examples built and ran on ${{ matrix.os }}"
+
+      - name: Verify ViPromt scalar export through Sigil and the C ABI
+        if: runner.os == 'Linux'
+        run: bash ir/tests/sigil.sh

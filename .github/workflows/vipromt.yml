@@ -1,0 +1,39 @@
+name: ViPromt IR
+on:
+  push:
+    paths: ['ir/**', '.github/workflows/vipromt.yml']
+  pull_request:
+    paths: ['ir/**', '.github/workflows/vipromt.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conformance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: ir
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install verification tools only
+        run: |
+          npm install -g typescript@5.9.3 --ignore-scripts
+          python3 -m pip install tiktoken==0.12.0
+          rustc --version
+          go version
+      - name: SDK, MCP, generated code and tokenizer check
+        run: |
+          npm test
+          node tests/parity.mjs --all
+          node bench/measure.mjs > /tmp/vipromt-tokens.json
+          diff -u bench/results.json /tmp/vipromt-tokens.json
+          npm pack --dry-run
